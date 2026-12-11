@@ -1,5 +1,5 @@
 django>=5.2,<5.3
-psycopg[binary]>=3.2
+psycopg[binary]>=3.3.10
 gunicorn>=23
 whitenoise>=6.8
 django-otp>=1.5
